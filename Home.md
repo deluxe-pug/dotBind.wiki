@@ -28,7 +28,9 @@ https://github.com/snowplow/snowplow/wiki/Setting-up-PostgreSQL#ec2
 
 ### Configure Postgres
 ```sudo vim /var/lib/pgsql9/data/pg_hba.conf```
-configure postgres change method to trust
+configure postgres change method to trust, and see the following screenshot of the dotBind configuration
+
+![](https://dl.dropbox.com/s/unu1vv7bi5mf3l4/postgresConfig.jpg?dl=0)
 
 ```sudo service postgresql start```
 starts a postgresql server, make sure you restart the server every time you reconfigure
