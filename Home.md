@@ -58,5 +58,5 @@ Do the following for all the ports open to public. Since nodal runs on port 3000
 
 ```sudo iptables -A OUTPUT -p tcp -m tcp --dport 3000 -j ACCEPT```
 
-Also make sure set up a security group for port 3000 and other ports you are opening to public from your AWS console.
+Also make sure set up a security group for port 3000 and other ports you are opening to public from your AWS console. See the following screen shot for the security group setting of dotBind.
 ![](https://dl.dropboxusercontent.com/s/vm6phpmijcw46e5/securityGroups.jpg?dl=0)
