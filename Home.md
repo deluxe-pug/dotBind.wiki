@@ -49,3 +49,13 @@ connect to the database named someDatabase
 ```\dt ```
 show tables within someDatabase
 
+### Setup ports for node on AWS
+http://www.lauradhamilton.com/how-to-set-up-a-nodejs-web-server-on-amazon-ec2
+
+* Do the following for all the ports open to public
+Since nodal runs on port 3000 by default, we need to open the Linux firewall to allow connections on port 3000:
+
+```sudo iptables -A INPUT -p tcp -m tcp --sport 3000 -j ACCEPT```
+```sudo iptables -A OUTPUT -p tcp -m tcp --dport 3000 -j ACCEPT```
+
+Also make sure set up a security group for port 3000 from your AWS console.
