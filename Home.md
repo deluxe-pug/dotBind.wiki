@@ -13,12 +13,17 @@ https://github.com/snowplow/snowplow/wiki/Setting-up-PostgreSQL#ec2
 
 ### Configure Postgres
 **sudo vim /var/lib/pgsql9/data/pg_hba.conf** // configure postgres change method to trust
+
 **sudo service postgresql start** // starts a postgresql server, make sure you restart the server every time you reconfigure
 
 ### Prosgres Terminal Commands
 **sudo su - postgres** // log into postgres
+
 **psql -U postgres** // log into psql as user postgres
+
 **\list or \l** // list all databases
-**\c someDatabase** // connect to database named someDatabas
+
+**\c someDatabase** // connect to database named someDatabase
+
 **\dt** // show tables
 
