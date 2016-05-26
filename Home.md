@@ -11,10 +11,15 @@ http://adndevblog.typepad.com/cloud_and_mobile/2014/12/setup-nodejs-enviroment-o
 ### configuring Node
 If you run into the following error message when configuring read-only files in the tutorial above
 ```E45: 'readonly' option is set (add ! to override)```
+
 See the following stackoverflow post
+
 http://stackoverflow.com/questions/28635647/how-can-i-save-a-file-i-opened-in-vim-as-the-wrong-user
+
 I also used the following terminal commands
+
 ```:w !sudo tee %``` sudo save without exiting
+
 ```:q!``` to quit without saving (short for :quit!)
 
 ### Install Postgres
