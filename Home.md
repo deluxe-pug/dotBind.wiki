@@ -5,8 +5,7 @@ Welcome to the dotBind wiki!
 dotBind is deployed on an AWS EC2 instance. 
 
 ### Install Node
-**make sure** you install node v5.10.1 or above, clone from the latest node repo **not** the one shown on tutorial
-https://github.com/nodejs/node.git
+I used the following tutorial for installing node, but **make sure** you install node v5.10.1 or above, clone from the latest node repo **not** the one shown on tutorial: https://github.com/nodejs/node.git
 http://adndevblog.typepad.com/cloud_and_mobile/2014/12/setup-nodejs-enviroment-on-amazon-ec2-linux-1.html
 
 ### Install Postgres
